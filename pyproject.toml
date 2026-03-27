@@ -1,0 +1,15 @@
+[project]
+name = "ocr"
+version = "1.0.0"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "flydenity>=0.1.6",
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.3",
+    "opencv-python>=4.13.0.92",
+    "paddleocr>=3.4.0",
+    "paddlepaddle>=3.3.0",
+    "pillow>=12.1.1",
+    "ultralytics>=8.4.25",
+]
